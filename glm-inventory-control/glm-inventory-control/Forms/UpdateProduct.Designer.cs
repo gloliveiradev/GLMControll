@@ -40,7 +40,7 @@ namespace GlmInventoryControl.Forms
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
-            this.cbnomeProd = new System.Windows.Forms.ComboBox();
+            this.cbProductName = new System.Windows.Forms.ComboBox();
             this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -179,16 +179,16 @@ namespace GlmInventoryControl.Forms
             this.label4.TabIndex = 62;
             this.label4.Text = "Department";
             // 
-            // cbnomeProd
+            // cbProductName
             // 
-            this.cbnomeProd.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
-            this.cbnomeProd.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cbnomeProd.FormattingEnabled = true;
-            this.cbnomeProd.Location = new System.Drawing.Point(37, 90);
-            this.cbnomeProd.Name = "cbnomeProd";
-            this.cbnomeProd.Size = new System.Drawing.Size(368, 44);
-            this.cbnomeProd.TabIndex = 64;
-            this.cbnomeProd.SelectedIndexChanged += new System.EventHandler(this.cbnomeProd_SelectedIndexChanged);
+            this.cbProductName.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
+            this.cbProductName.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cbProductName.FormattingEnabled = true;
+            this.cbProductName.Location = new System.Drawing.Point(37, 90);
+            this.cbProductName.Name = "cbProductName";
+            this.cbProductName.Size = new System.Drawing.Size(368, 44);
+            this.cbProductName.TabIndex = 64;
+            this.cbProductName.SelectedIndexChanged += new System.EventHandler(this.cbProductName_SelectedIndexChanged);
             // 
             // openFileDialog1
             // 
@@ -199,7 +199,7 @@ namespace GlmInventoryControl.Forms
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(965, 625);
-            this.Controls.Add(this.cbnomeProd);
+            this.Controls.Add(this.cbProductName);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.cmdImg);
             this.Controls.Add(this.pictureBox1);
@@ -233,9 +233,10 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.ComboBox cbnomeProd;
+        private System.Windows.Forms.ComboBox cbProductName;
         private System.Windows.Forms.OpenFileDialog openFileDialog1;
     }
 }
+
 
 

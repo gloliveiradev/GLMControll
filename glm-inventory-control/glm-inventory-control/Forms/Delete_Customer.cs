@@ -19,18 +19,18 @@ namespace GlmInventoryControl.Forms
         Classes.Customer dados = new Classes.Customer();
         public void CarregaTargetTable()
         {
-            comboboxnome.DisplayMember = "customerName";
-            comboboxnome.ValueMember = "idCustomer";
-            comboboxnome.DataSource = dados.ListNotIn().Tables[0];
+            comboBoxName.DisplayMember = "customerName";
+            comboBoxName.ValueMember = "idCustomer";
+            comboBoxName.DataSource = dados.ListNotIn().Tables[0];
         }
         private void Delete_Customer_Load(object sender, EventArgs e)
         {
             CarregaTargetTable();
         }
 
-        private void comboboxnome_SelectedIndexChanged(object sender, EventArgs e)
+        private void comboBoxName_SelectedIndexChanged(object sender, EventArgs e)
         {
-            dados.IdCustomer = int.Parse(comboboxnome.SelectedValue.ToString());
+            dados.IdCustomer = int.Parse(comboBoxName.SelectedValue.ToString());
             dados.LoadData();
             txtCpf.Text = dados.CustomerCpf;
             txtEndereco.Text = dados.CustomerAddress;
@@ -46,6 +46,7 @@ namespace GlmInventoryControl.Forms
     
     }
 }
+
 
 
 

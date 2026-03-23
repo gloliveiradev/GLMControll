@@ -134,7 +134,7 @@ namespace GlmInventoryControl.Forms
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(180, 29);
             this.label3.TabIndex = 67;
-            this.label3.Text = "Número do lote";
+            this.label3.Text = "Batch number";
             // 
             // label1
             // 
@@ -179,7 +179,7 @@ namespace GlmInventoryControl.Forms
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(227, 29);
             this.label2.TabIndex = 71;
-            this.label2.Text = "Número do estoque";
+            this.label2.Text = "Inventory number";
             // 
             // Update_Inventory
             // 
@@ -224,4 +224,6 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.Label label2;
     }
 }
+
+
 

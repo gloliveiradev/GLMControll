@@ -54,7 +54,7 @@ namespace GlmInventoryControl.Forms
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(276, 36);
             this.label2.TabIndex = 83;
-            this.label2.Text = "Número do estoque";
+            this.label2.Text = "Inventory number";
             // 
             // cbInventory
             // 
@@ -102,7 +102,7 @@ namespace GlmInventoryControl.Forms
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(218, 36);
             this.label3.TabIndex = 79;
-            this.label3.Text = "Número do lote";
+            this.label3.Text = "Batch number";
             // 
             // dateTimePicker1
             // 
@@ -234,4 +234,6 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.TextBox txtNumLote;
     }
 }
+
+
 

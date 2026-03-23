@@ -19,18 +19,18 @@ namespace GlmInventoryControl.Forms
         Classes.Customer dados = new Classes.Customer();
         public void carregar()
         {
-            comboboxnome.DisplayMember = "customerName";
-            comboboxnome.ValueMember = "idCustomer";
-            comboboxnome.DataSource = dados.List().Tables[0];
+            comboBoxName.DisplayMember = "customerName";
+            comboBoxName.ValueMember = "idCustomer";
+            comboBoxName.DataSource = dados.List().Tables[0];
         }
         private void Update_Customer_Load(object sender, EventArgs e)
         {
             carregar();
         }
 
-        private void comboboxnome_SelectedIndexChanged(object sender, EventArgs e)
+        private void comboBoxName_SelectedIndexChanged(object sender, EventArgs e)
         {
-            dados.IdCustomer = int.Parse(comboboxnome.SelectedValue.ToString());
+            dados.IdCustomer = int.Parse(comboBoxName.SelectedValue.ToString());
             dados.LoadData();
             txtCpf.Text = dados.CustomerCpf;
             txtEndereco.Text = dados.CustomerAddress;
@@ -42,13 +42,14 @@ namespace GlmInventoryControl.Forms
             dados.CustomerPhone = txtPhone.Text;
             dados.CustomerAddress = txtEndereco.Text;
             dados.CustomerCpf = txtCpf.Text;
-            dados.CustomerName = comboboxnome.Text;
+            dados.CustomerName = comboBoxName.Text;
             dados.UpdateCustomer();
             MessageBox.Show("Record updated successfully!");
             carregar();
         }
     }
 }
+
 
 
 

@@ -17,10 +17,10 @@ namespace GlmInventoryControl.Classes
 
 
 
-        public void InsertInstallment(int qtdInstallments, Decimal totalPrice)
+        public void InsertInstallment(int installmentQuantity, Decimal totalPrice)
         {
-            InstallmentPrice = totalPrice / qtdInstallments;
-            for (int i = 0; i < qtdInstallments; i++)
+            InstallmentPrice = totalPrice / installmentQuantity;
+            for (int i = 0; i < installmentQuantity; i++)
             {
                 string sql = $"Insert into Installments (idPayment, installmentNumber, installmentPrice) values ({IdPayment}, {i}, {InstallmentPrice.ToString().Replace(',', '.')})";
                 connection.Execute(sql);
@@ -29,5 +29,6 @@ namespace GlmInventoryControl.Classes
 
     }
 }
+
 
 

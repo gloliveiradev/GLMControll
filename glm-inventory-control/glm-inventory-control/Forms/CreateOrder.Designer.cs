@@ -359,7 +359,7 @@ namespace GlmInventoryControl.Forms
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(141, 24);
             this.label11.TabIndex = 88;
-            this.label11.Text = "Numero do lote";
+            this.label11.Text = "Batch number";
             // 
             // panel2
             // 
@@ -519,7 +519,7 @@ namespace GlmInventoryControl.Forms
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(232, 29);
             this.label9.TabIndex = 74;
-            this.label9.Text = "Número de parcelas";
+            this.label9.Text = "Installment count";
             this.label9.Visible = false;
             // 
             // label12
@@ -646,6 +646,8 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.Button cmdCancelar;
     }
 }
+
+
 
 
 

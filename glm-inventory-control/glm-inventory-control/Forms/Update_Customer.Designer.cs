@@ -33,7 +33,7 @@ namespace GlmInventoryControl.Forms
             this.txtPhone = new System.Windows.Forms.TextBox();
             this.txtEndereco = new System.Windows.Forms.TextBox();
             this.txtCpf = new System.Windows.Forms.TextBox();
-            this.comboboxnome = new System.Windows.Forms.ComboBox();
+            this.comboBoxName = new System.Windows.Forms.ComboBox();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -84,16 +84,16 @@ namespace GlmInventoryControl.Forms
             this.txtCpf.Size = new System.Drawing.Size(364, 41);
             this.txtCpf.TabIndex = 19;
             // 
-            // comboboxnome
+            // comboBoxName
             // 
-            this.comboboxnome.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
-            this.comboboxnome.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboboxnome.FormattingEnabled = true;
-            this.comboboxnome.Location = new System.Drawing.Point(219, 108);
-            this.comboboxnome.Name = "comboboxnome";
-            this.comboboxnome.Size = new System.Drawing.Size(364, 44);
-            this.comboboxnome.TabIndex = 27;
-            this.comboboxnome.SelectedIndexChanged += new System.EventHandler(this.comboboxnome_SelectedIndexChanged);
+            this.comboBoxName.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
+            this.comboBoxName.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.comboBoxName.FormattingEnabled = true;
+            this.comboBoxName.Location = new System.Drawing.Point(219, 108);
+            this.comboBoxName.Name = "comboBoxName";
+            this.comboBoxName.Size = new System.Drawing.Size(364, 44);
+            this.comboBoxName.TabIndex = 27;
+            this.comboBoxName.SelectedIndexChanged += new System.EventHandler(this.comboBoxName_SelectedIndexChanged);
             // 
             // label1
             // 
@@ -148,7 +148,7 @@ namespace GlmInventoryControl.Forms
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.comboboxnome);
+            this.Controls.Add(this.comboBoxName);
             this.Controls.Add(this.cmdUpdate);
             this.Controls.Add(this.txtPhone);
             this.Controls.Add(this.txtEndereco);
@@ -167,13 +167,14 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.TextBox txtPhone;
         private System.Windows.Forms.TextBox txtEndereco;
         private System.Windows.Forms.TextBox txtCpf;
-        private System.Windows.Forms.ComboBox comboboxnome;
+        private System.Windows.Forms.ComboBox comboBoxName;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
     }
 }
+
 
 
 

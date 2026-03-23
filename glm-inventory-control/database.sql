@@ -342,11 +342,11 @@ SET IDENTITY_INSERT [dbo].[OrderItems] OFF
 GO
 SET IDENTITY_INSERT [dbo].[Payment] ON 
 
-INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (2, 3, N'Crediário', 3, CAST(61.42 AS Decimal(9, 2)))
-INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (3, 4, N'À vista', 0, CAST(150.01 AS Decimal(9, 2)))
-INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (4, 6, N'À vista', 0, CAST(128.95 AS Decimal(9, 2)))
-INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (5, 8, N'À vista', 0, CAST(216.92 AS Decimal(9, 2)))
-INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (6, 9, N'À vista', 0, CAST(1672.99 AS Decimal(9, 2)))
+INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (2, 3, N'Installment', 3, CAST(61.42 AS Decimal(9, 2)))
+INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (3, 4, N'Cash', 0, CAST(150.01 AS Decimal(9, 2)))
+INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (4, 6, N'Cash', 0, CAST(128.95 AS Decimal(9, 2)))
+INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (5, 8, N'Cash', 0, CAST(216.92 AS Decimal(9, 2)))
+INSERT [dbo].[Payment] ([idPayment], [idOrder], [paymentMethod], [installmentCount], [totalPrice]) VALUES (6, 9, N'Cash', 0, CAST(1672.99 AS Decimal(9, 2)))
 SET IDENTITY_INSERT [dbo].[Payment] OFF
 GO
 SET IDENTITY_INSERT [dbo].[Installments] ON 

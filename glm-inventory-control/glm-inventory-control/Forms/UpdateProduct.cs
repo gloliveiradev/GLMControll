@@ -22,9 +22,9 @@ namespace GlmInventoryControl.Forms
         Classes.Department dadosDepartment = new Classes.Department();
         public void carregar()
         {
-            cbnomeProd.DisplayMember = "productName";
-            cbnomeProd.ValueMember = "idProduct";
-            cbnomeProd.DataSource = dados.List().Tables[0];
+            cbProductName.DisplayMember = "productName";
+            cbProductName.ValueMember = "idProduct";
+            cbProductName.DataSource = dados.List().Tables[0];
             cbDepartment.DisplayMember = "departmentName";
             cbDepartment.ValueMember = "idDepartment";
             cbDepartment.DataSource = dadosDepartment.List().Tables[0];
@@ -34,9 +34,9 @@ namespace GlmInventoryControl.Forms
             carregar();
         }
 
-        private void cbnomeProd_SelectedIndexChanged(object sender, EventArgs e)
+        private void cbProductName_SelectedIndexChanged(object sender, EventArgs e)
         {
-            dados.IdProduct = int.Parse(cbnomeProd.SelectedValue.ToString());
+            dados.IdProduct = int.Parse(cbProductName.SelectedValue.ToString());
             dados.Consult();
             if (!(dados.ProductPhoto is null))
             {
@@ -85,5 +85,6 @@ namespace GlmInventoryControl.Forms
         }
     }
 }
+
 
 
