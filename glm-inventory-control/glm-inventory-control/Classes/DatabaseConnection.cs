@@ -5,8 +5,8 @@ namespace GlmInventoryControl.Classes
 {
     internal class DatabaseConnection
     {
-        private const string ServerName = "GUSTAVONOT";
-        private const string DatabaseName = "SIIP_MOBIT_SANTAREM";
+        private const string ServerName = @"GUSTAVOPC\SQLEXPRESS";
+        private const string DatabaseName = "GLM_INVENTORY_CONTROL";
         private static readonly string MasterConnectionString = $"Server={ServerName};Database=master;Trusted_Connection=true;TrustServerCertificate=True";
         private static readonly string AppConnectionString = $"Server={ServerName};Database={DatabaseName};Trusted_Connection=true;TrustServerCertificate=True";
 

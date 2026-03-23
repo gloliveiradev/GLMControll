@@ -31,9 +31,9 @@ GLM Inventory Control is a Windows Forms (.NET Framework 4.7.2) desktop applicat
 
 The application expects SQL Server at:
 
-`Server=GUSTAVONOT;Database=SIIP_MOBIT_SANTAREM;Trusted_Connection=true;TrustServerCertificate=True`
+`Server=GUSTAVOPC\\SQLEXPRESS;Database=GLM_INVENTORY_CONTROL;Trusted_Connection=true;TrustServerCertificate=True`
 
-On startup, the app checks if `SIIP_MOBIT_SANTAREM` exists and creates it automatically when missing.
+On startup, the app checks if `GLM_INVENTORY_CONTROL` exists and creates it automatically when missing.
 
 To create all tables, views, and constraints, run:
 

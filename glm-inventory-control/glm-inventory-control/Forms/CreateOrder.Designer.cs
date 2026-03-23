@@ -191,7 +191,7 @@ namespace GlmInventoryControl.Forms
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(190, 29);
             this.label10.TabIndex = 74;
-            this.label10.Text = "Name do cliente";
+            this.label10.Text = "Customer name";
             // 
             // label1
             // 
@@ -202,7 +202,7 @@ namespace GlmInventoryControl.Forms
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(237, 29);
             this.label1.TabIndex = 75;
-            this.label1.Text = "Name do funcionario";
+            this.label1.Text = "Employee name";
             // 
             // label2
             // 
@@ -278,7 +278,7 @@ namespace GlmInventoryControl.Forms
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(147, 24);
             this.label4.TabIndex = 81;
-            this.label4.Text = "Total do pedido:";
+            this.label4.Text = "Order total:";
             // 
             // label7
             // 
@@ -321,7 +321,7 @@ namespace GlmInventoryControl.Forms
             this.cmdAddProduct.Name = "cmdAddProduct";
             this.cmdAddProduct.Size = new System.Drawing.Size(265, 48);
             this.cmdAddProduct.TabIndex = 84;
-            this.cmdAddProduct.Text = "Adicionar produto ao pedido";
+            this.cmdAddProduct.Text = "Add product to order";
             this.cmdAddProduct.UseVisualStyleBackColor = true;
             this.cmdAddProduct.Click += new System.EventHandler(this.cmdAddProduct_Click);
             // 
@@ -334,7 +334,7 @@ namespace GlmInventoryControl.Forms
             this.cmdIniciarOrder.Name = "cmdIniciarOrder";
             this.cmdIniciarOrder.Size = new System.Drawing.Size(208, 39);
             this.cmdIniciarOrder.TabIndex = 86;
-            this.cmdIniciarOrder.Text = "Iniciar pedido";
+            this.cmdIniciarOrder.Text = "Start order";
             this.cmdIniciarOrder.UseVisualStyleBackColor = true;
             this.cmdIniciarOrder.Click += new System.EventHandler(this.cmdIniciarOrder_Click);
             // 
@@ -646,6 +646,7 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.Button cmdCancelar;
     }
 }
+
 
 
 

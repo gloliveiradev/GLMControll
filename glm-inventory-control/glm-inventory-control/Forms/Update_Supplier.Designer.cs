@@ -48,7 +48,7 @@ namespace GlmInventoryControl.Forms
             this.cmdAlter.Name = "cmdAlter";
             this.cmdAlter.Size = new System.Drawing.Size(271, 95);
             this.cmdAlter.TabIndex = 33;
-            this.cmdAlter.Text = "Update fornecedor";
+            this.cmdAlter.Text = "Update supplier";
             this.cmdAlter.UseVisualStyleBackColor = true;
             this.cmdAlter.Click += new System.EventHandler(this.cmdAlter_Click);
             // 
@@ -147,5 +147,6 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.ComboBox comboBox1;
     }
 }
+
 
 

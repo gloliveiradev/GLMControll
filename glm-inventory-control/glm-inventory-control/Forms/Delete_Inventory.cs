@@ -49,7 +49,7 @@ namespace GlmInventoryControl.Forms
             dateTimePicker1.Text = dataInventory.InventoryExpirationDate;
         }
 
-        private void cmdexcluir_Click(object sender, EventArgs e)
+        private void cmdDelete_Click(object sender, EventArgs e)
         {
             dataInventory.Delete();
             MessageBox.Show("Inventory deleted successfully!");
@@ -58,6 +58,8 @@ namespace GlmInventoryControl.Forms
         }
     }
 }
+
+
 
 
 

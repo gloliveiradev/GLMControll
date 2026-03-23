@@ -112,7 +112,7 @@ namespace GlmInventoryControl.Forms
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(286, 36);
             this.label1.TabIndex = 54;
-            this.label1.Text = "Name do fornecedor";
+            this.label1.Text = "Supplier name";
             // 
             // label2
             // 
@@ -219,5 +219,6 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.NumericUpDown nudQuantity;
     }
 }
+
 
 

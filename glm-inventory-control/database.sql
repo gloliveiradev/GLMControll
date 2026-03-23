@@ -1,84 +1,13 @@
 ﻿USE [master]
 GO
-/****** Object:  Database [SIIP_MOBIT_SANTAREM]    Script Date: 22/11/2021 17:59:03 ******/
-CREATE DATABASE [SIIP_MOBIT_SANTAREM]
- CONTAINMENT = NONE
- ON  PRIMARY 
-( NAME = N'SIIP_MOBIT_SANTAREM', FILENAME = N'C:\Program Files\Microsoft SQL Server\MSSQL15.SQLEXPRESS\MSSQL\DATA\SIIP_MOBIT_SANTAREM.mdf' , SIZE = 8192KB , MAXSIZE = UNLIMITED, FILEGROWTH = 65536KB )
- LOG ON 
-( NAME = N'SIIP_MOBIT_SANTAREM_log', FILENAME = N'C:\Program Files\Microsoft SQL Server\MSSQL15.SQLEXPRESS\MSSQL\DATA\SIIP_MOBIT_SANTAREM_log.ldf' , SIZE = 8192KB , MAXSIZE = 2048GB , FILEGROWTH = 65536KB )
- WITH CATALOG_COLLATION = DATABASE_DEFAULT
+
+IF DB_ID(N'GLM_INVENTORY_CONTROL') IS NULL
+BEGIN
+    CREATE DATABASE [GLM_INVENTORY_CONTROL];
+END
 GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET COMPATIBILITY_LEVEL = 150
-GO
-IF (1 = FULLTEXTSERVICEPROPERTY('IsFullTextInstalled'))
-begin
-EXEC [SIIP_MOBIT_SANTAREM].[dbo].[sp_fulltext_database] @action = 'enable'
-end
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET ANSI_NULL_DEFAULT OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET ANSI_NULLS OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET ANSI_PADDING OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET ANSI_WARNINGS OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET ARITHABORT OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET AUTO_CLOSE OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET AUTO_SHRINK OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET AUTO_UPDATE_STATISTICS ON 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET CURSOR_CLOSE_ON_COMMIT OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET CURSOR_DEFAULT  GLOBAL 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET CONCAT_NULL_YIELDS_NULL OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET NUMERIC_ROUNDABORT OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET QUOTED_IDENTIFIER OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET RECURSIVE_TRIGGERS OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET  DISABLE_BROKER 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET AUTO_UPDATE_STATISTICS_ASYNC OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET DATE_CORRELATION_OPTIMIZATION OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET TRUSTWORTHY OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET ALLOW_SNAPSHOT_ISOLATION OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET PARAMETERIZATION SIMPLE 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET READ_COMMITTED_SNAPSHOT OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET HONOR_BROKER_PRIORITY OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET RECOVERY SIMPLE 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET  MULTI_USER 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET PAGE_VERIFY CHECKSUM  
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET DB_CHAINING OFF 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET FILESTREAM( NON_TRANSACTED_ACCESS = OFF ) 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET TARGET_RECOVERY_TIME = 60 SECONDS 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET DELAYED_DURABILITY = DISABLED 
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET ACCELERATED_DATABASE_RECOVERY = OFF  
-GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET QUERY_STORE = OFF
-GO
-USE [SIIP_MOBIT_SANTAREM]
+
+USE [GLM_INVENTORY_CONTROL]
 GO
 /****** Object:  Table [dbo].[Inventory]    Script Date: 22/11/2021 17:59:03 ******/
 SET ANSI_NULLS ON
@@ -318,7 +247,7 @@ SET IDENTITY_INSERT [dbo].[Employee] ON
 
 INSERT [dbo].[Employee] ([idEmployee], [employeeCpf], [employeeName], [employeeBirthDate], [employeeAddress], [employeePhone], [employeeRole]) VALUES (1, N'12312312332', N'Gustavo', N'16-02-2000', N'campos gerais', N'1231231231', N'caixa')
 INSERT [dbo].[Employee] ([idEmployee], [employeeCpf], [employeeName], [employeeBirthDate], [employeeAddress], [employeePhone], [employeeRole]) VALUES (2, N'31231243243', N'Marcus', N'22-11-2021', N'campo do meio', N'1231231231', N'Gerente')
-INSERT [dbo].[Employee] ([idEmployee], [employeeCpf], [employeeName], [employeeBirthDate], [employeeAddress], [employeePhone], [employeeRole]) VALUES (3, N'13231234543', N'Lucas', N'16-01-2002', N'machado', N'1231231231', N'estoque')
+INSERT [dbo].[Employee] ([idEmployee], [employeeCpf], [employeeName], [employeeBirthDate], [employeeAddress], [employeePhone], [employeeRole]) VALUES (3, N'13231234543', N'Lucas', N'16-01-2002', N'machado', N'1231231231', N'inventory')
 SET IDENTITY_INSERT [dbo].[Employee] OFF
 GO
 SET IDENTITY_INSERT [dbo].[OrderItems] ON 
@@ -442,9 +371,9 @@ REFERENCES [dbo].[Department] ([idDepartment])
 GO
 ALTER TABLE [dbo].[Product] CHECK CONSTRAINT [FK_Product_Department]
 GO
-EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'idSupplier(estoque) - idSupplier(fornecedor)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Inventory', @level2type=N'CONSTRAINT',@level2name=N'FK_Inventory_Supplier'
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'idSupplier(Inventory) - idSupplier(Supplier)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Inventory', @level2type=N'CONSTRAINT',@level2name=N'FK_Inventory_Supplier'
 GO
-EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'idProduct de estoque se relaciona com o id produto de produto
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'idProduct from Inventory is related to idProduct from Product
 ' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Inventory', @level2type=N'CONSTRAINT',@level2name=N'FK_Inventory_Product'
 GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'idCustomer(Order) - idCustomer(Customer)
@@ -452,11 +381,11 @@ EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'idCustomer(Ord
 GO
 EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'idEmployee(Order)-idEmployee(Employee)' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Order', @level2type=N'CONSTRAINT',@level2name=N'FK_Order_Employee'
 GO
-EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'Relaciona o idDepartment de produto com o idDepartment do Department' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Product', @level2type=N'CONSTRAINT',@level2name=N'FK_Product_Department'
+EXEC sys.sp_addextendedproperty @name=N'MS_Description', @value=N'Relates Product.idDepartment to Department.idDepartment' , @level0type=N'SCHEMA',@level0name=N'dbo', @level1type=N'TABLE',@level1name=N'Product', @level2type=N'CONSTRAINT',@level2name=N'FK_Product_Department'
 GO
 USE [master]
 GO
-ALTER DATABASE [SIIP_MOBIT_SANTAREM] SET  READ_WRITE 
+ALTER DATABASE [GLM_INVENTORY_CONTROL] SET READ_WRITE
 GO
 
 

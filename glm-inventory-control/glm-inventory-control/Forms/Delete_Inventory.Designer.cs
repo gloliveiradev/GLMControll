@@ -37,7 +37,7 @@ namespace GlmInventoryControl.Forms
             this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
             this.nudQuantity = new System.Windows.Forms.NumericUpDown();
             this.label4 = new System.Windows.Forms.Label();
-            this.cmdexcluir = new System.Windows.Forms.Button();
+            this.cmdDelete = new System.Windows.Forms.Button();
             this.cbSupplier = new System.Windows.Forms.ComboBox();
             this.cbProduct = new System.Windows.Forms.ComboBox();
             this.txtNumLote = new System.Windows.Forms.TextBox();
@@ -78,7 +78,7 @@ namespace GlmInventoryControl.Forms
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(286, 36);
             this.label1.TabIndex = 81;
-            this.label1.Text = "Name do fornecedor";
+            this.label1.Text = "Supplier name";
             // 
             // label6
             // 
@@ -143,21 +143,21 @@ namespace GlmInventoryControl.Forms
             this.label4.TabIndex = 76;
             this.label4.Text = "Quantity";
             // 
-            // cmdexcluir
+            // cmdDelete
             // 
-            this.cmdexcluir.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
-            this.cmdexcluir.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmdexcluir.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.cmdexcluir.Location = new System.Drawing.Point(400, 554);
-            this.cmdexcluir.Margin = new System.Windows.Forms.Padding(4);
-            this.cmdexcluir.MaximumSize = new System.Drawing.Size(196, 48);
-            this.cmdexcluir.MinimumSize = new System.Drawing.Size(196, 48);
-            this.cmdexcluir.Name = "cmdexcluir";
-            this.cmdexcluir.Size = new System.Drawing.Size(196, 48);
-            this.cmdexcluir.TabIndex = 75;
-            this.cmdexcluir.Text = "Delete";
-            this.cmdexcluir.UseVisualStyleBackColor = true;
-            this.cmdexcluir.Click += new System.EventHandler(this.cmdexcluir_Click);
+            this.cmdDelete.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)));
+            this.cmdDelete.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cmdDelete.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.cmdDelete.Location = new System.Drawing.Point(400, 554);
+            this.cmdDelete.Margin = new System.Windows.Forms.Padding(4);
+            this.cmdDelete.MaximumSize = new System.Drawing.Size(196, 48);
+            this.cmdDelete.MinimumSize = new System.Drawing.Size(196, 48);
+            this.cmdDelete.Name = "cmdDelete";
+            this.cmdDelete.Size = new System.Drawing.Size(196, 48);
+            this.cmdDelete.TabIndex = 75;
+            this.cmdDelete.Text = "Delete";
+            this.cmdDelete.UseVisualStyleBackColor = true;
+            this.cmdDelete.Click += new System.EventHandler(this.cmdDelete_Click);
             // 
             // cbSupplier
             // 
@@ -204,7 +204,7 @@ namespace GlmInventoryControl.Forms
             this.Controls.Add(this.dateTimePicker1);
             this.Controls.Add(this.nudQuantity);
             this.Controls.Add(this.label4);
-            this.Controls.Add(this.cmdexcluir);
+            this.Controls.Add(this.cmdDelete);
             this.Controls.Add(this.cbSupplier);
             this.Controls.Add(this.cbProduct);
             this.Controls.Add(this.txtNumLote);
@@ -228,12 +228,15 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.DateTimePicker dateTimePicker1;
         private System.Windows.Forms.NumericUpDown nudQuantity;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Button cmdexcluir;
+        private System.Windows.Forms.Button cmdDelete;
         private System.Windows.Forms.ComboBox cbSupplier;
         private System.Windows.Forms.ComboBox cbProduct;
         private System.Windows.Forms.TextBox txtNumLote;
     }
 }
+
+
+
 
 
 

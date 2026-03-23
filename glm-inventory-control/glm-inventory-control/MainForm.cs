@@ -270,7 +270,7 @@ namespace GlmInventoryControl
 
         private void UpdateDepartment_Click(object sender, EventArgs e)
         {
-            //alterarInventory
+            //updateInventory
             OpenChildForm(new Forms.Update_Inventory(), sender);
         }
 
@@ -311,5 +311,6 @@ namespace GlmInventoryControl
         }
     }
 }
+
 
 

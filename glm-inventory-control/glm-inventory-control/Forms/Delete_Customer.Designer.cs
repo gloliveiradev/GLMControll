@@ -105,7 +105,7 @@ namespace GlmInventoryControl.Forms
             this.cmdDelete.Name = "cmdDelete";
             this.cmdDelete.Size = new System.Drawing.Size(239, 91);
             this.cmdDelete.TabIndex = 35;
-            this.cmdDelete.Text = "Delete cliente";
+            this.cmdDelete.Text = "Delete customer";
             this.cmdDelete.UseVisualStyleBackColor = true;
             this.cmdDelete.Click += new System.EventHandler(this.cmdDelete_Click);
             // 
@@ -174,6 +174,7 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.TextBox txtCpf;
     }
 }
+
 
 
 

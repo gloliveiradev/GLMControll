@@ -90,7 +90,7 @@ namespace GlmInventoryControl.Forms
             this.cmdUpdate.Name = "cmdUpdate";
             this.cmdUpdate.Size = new System.Drawing.Size(147, 69);
             this.cmdUpdate.TabIndex = 63;
-            this.cmdUpdate.Text = "Update estoque";
+            this.cmdUpdate.Text = "Update inventory";
             this.cmdUpdate.UseVisualStyleBackColor = true;
             this.cmdUpdate.Click += new System.EventHandler(this.cmdUpdate_Click);
             // 
@@ -145,7 +145,7 @@ namespace GlmInventoryControl.Forms
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(236, 29);
             this.label1.TabIndex = 69;
-            this.label1.Text = "Name do fornecedor";
+            this.label1.Text = "Supplier name";
             // 
             // label6
             // 
@@ -224,6 +224,7 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.Label label2;
     }
 }
+
 
 
 

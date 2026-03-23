@@ -59,7 +59,7 @@ namespace GlmInventoryControl.Forms
             this.cmdExclu.Name = "cmdExclu";
             this.cmdExclu.Size = new System.Drawing.Size(203, 77);
             this.cmdExclu.TabIndex = 40;
-            this.cmdExclu.Text = "Delete fornecedor";
+            this.cmdExclu.Text = "Delete supplier";
             this.cmdExclu.UseVisualStyleBackColor = true;
             this.cmdExclu.Click += new System.EventHandler(this.cmdExclu_Click);
             // 
@@ -143,5 +143,6 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.Label label1;
     }
 }
+
 
 
