@@ -22,10 +22,11 @@ namespace GlmInventoryControl.Forms
             dataDepartment.DepartmentName = txtDepartmentName.Text;
             dataDepartment.InsertDepartment();
             txtDepartmentName.Text = "";
-            MessageBox.Show("Department incluído com sucesso");
+            MessageBox.Show("Department added successfully");
             txtDepartmentName.Clear();
         }
     }
 }
+
 
 

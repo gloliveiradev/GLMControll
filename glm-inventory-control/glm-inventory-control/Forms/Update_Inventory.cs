@@ -53,10 +53,11 @@ namespace GlmInventoryControl.Forms
             dataInventory.InventoryQuantity = Convert.ToInt32(nudQuantity.Value);
             dataInventory.InventoryExpirationDate = dateTimePicker1.Text;
             dataInventory.Update();
-            MessageBox.Show("Registro alterado com sucesso!");
+            MessageBox.Show("Record updated successfully!");
         }   
     }
 }
+
 
 
 

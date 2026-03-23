@@ -111,7 +111,7 @@ namespace GlmInventoryControl.Forms
             cbEmployee.DataSource = dataEmployee.List().Tables[0];
             cbEmployee.DropDownStyle = ComboBoxStyle.DropDownList;
 
-            cbFormaPag.Text = "À vista";
+            cbFormaPag.Text = "Cash";
             /*
             cbProduct.DisplayMember = "productName";
             cbProduct.ValueMember = "idProduct";
@@ -123,14 +123,14 @@ namespace GlmInventoryControl.Forms
 
         private void button1_Click(object sender, EventArgs e)
         {
-            if (cbFormaPag.SelectedItem == "Crediário") 
+            if (cbFormaPag.SelectedItem == "Installment") 
             {
                 dataPayment.InstallmentCount = int.Parse(cbInstallment.SelectedItem.ToString());
             }
             dataPayment.PaymentMethod = cbFormaPag.SelectedItem.ToString();
             dataPayment.TotalPrice = orderDate.TotalPrice.ToString();
             dataPayment.InsertPayment();
-            if (cbFormaPag.SelectedItem == "Crediário")
+            if (cbFormaPag.SelectedItem == "Installment")
             {
                 dataPayment.ConsultLastIdPayment();
                 dataInstallment.IdPayment = dataPayment.IdPayment;
@@ -142,7 +142,7 @@ namespace GlmInventoryControl.Forms
 
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if(cbFormaPag.SelectedItem == "Crediário")
+            if(cbFormaPag.SelectedItem == "Installment")
             {
                 lblInstallments.Visible = true;
                 txtValorInstallments.Visible = true;
@@ -166,6 +166,7 @@ namespace GlmInventoryControl.Forms
         }
     }
 }
+
 
 
 

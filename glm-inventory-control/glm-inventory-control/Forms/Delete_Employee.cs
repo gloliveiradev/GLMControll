@@ -42,11 +42,12 @@ namespace GlmInventoryControl.Forms
         private void alterFunc_Click_1(object sender, EventArgs e)
         {
             dados.Delete();
-            MessageBox.Show("Employee excluido !!");
+            MessageBox.Show("Employee deleted!");
             carregarTargetTable();
         }
     }
 }
+
 
 
 

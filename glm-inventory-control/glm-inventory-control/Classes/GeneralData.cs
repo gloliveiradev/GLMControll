@@ -57,7 +57,7 @@ namespace GlmInventoryControl.Classes
 
         public DataSet ListOrderItemsByProductName(int i)
         {
-            string sql = $"select top {i} iprod.orderItemQuantity as 'Quantity', p.productName as 'Name', iprod.orderItemPrice as 'Preço' from OrderItems iprod inner join Inventory e on iprod.idInventory = e.idInventory inner join Product p on p.idProduct = e.idProduct order by iprod.idOrderItem desc";
+            string sql = $"select top {i} iprod.orderItemQuantity as 'Quantity', p.productName as 'Name', iprod.orderItemPrice as 'Price' from OrderItems iprod inner join Inventory e on iprod.idInventory = e.idInventory inner join Product p on p.idProduct = e.idProduct order by iprod.idOrderItem desc";
             connection.ListInfo(sql);
 
             connection.Disconnect();
@@ -102,6 +102,7 @@ namespace GlmInventoryControl.Classes
 
     }
 }
+
 
 
 

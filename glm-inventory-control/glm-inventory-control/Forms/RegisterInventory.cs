@@ -47,13 +47,14 @@ namespace GlmInventoryControl.Forms
             dataInventory.IdSupplier = int.Parse(cbSupplier.SelectedValue.ToString());
             dataInventory.IdProduct = int.Parse(cbProduct.SelectedValue.ToString());
             dataInventory.InsertInventory();
-            MessageBox.Show("Inventory cadastrado com sucesso!");
+            MessageBox.Show("Inventory registered successfully!");
             txtNumLote.Text = "";
             nudQuantity.Value = 0;
             carregarTargetTable();
         }
     }
 }
+
 
 
 

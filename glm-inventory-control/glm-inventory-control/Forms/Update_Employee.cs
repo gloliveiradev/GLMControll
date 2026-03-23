@@ -43,10 +43,11 @@ namespace GlmInventoryControl.Forms
             dados.EmployeeAddress = txtEndereco.Text;
             dados.EmployeePhone = txtPhone.Text;
             dados.UpdateEmployee();
-            MessageBox.Show("Dados alterados !!");
+            MessageBox.Show("Data updated!");
         }
     }
 }
+
 
 
 

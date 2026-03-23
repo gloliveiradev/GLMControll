@@ -44,11 +44,12 @@ namespace GlmInventoryControl.Forms
             dados.CustomerCpf = txtCpf.Text;
             dados.CustomerName = comboboxnome.Text;
             dados.UpdateCustomer();
-            MessageBox.Show("Registro alterado com sucesso!");
+            MessageBox.Show("Record updated successfully!");
             carregar();
         }
     }
 }
+
 
 
 

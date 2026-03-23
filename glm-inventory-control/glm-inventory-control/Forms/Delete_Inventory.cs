@@ -52,12 +52,13 @@ namespace GlmInventoryControl.Forms
         private void cmdexcluir_Click(object sender, EventArgs e)
         {
             dataInventory.Delete();
-            MessageBox.Show("Inventory excluido com sucesso!");
+            MessageBox.Show("Inventory deleted successfully!");
             carregarTargetTable();
 
         }
     }
 }
+
 
 
 

@@ -34,9 +34,10 @@ namespace GlmInventoryControl.Forms
             txtEndereco.Text = "";
             txtName.Text = "";
             txtPhone.Text = "";
-            MessageBox.Show("Customer incluído com sucesso");
+            MessageBox.Show("Customer added successfully");
         }
     }
 }
+
 
 

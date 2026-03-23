@@ -51,7 +51,7 @@ namespace GlmInventoryControl.Forms
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(261, 36);
             this.label2.TabIndex = 79;
-            this.label2.Text = "Número do pedido";
+            this.label2.Text = "Order number";
             // 
             // cbOrder
             // 
@@ -148,7 +148,7 @@ namespace GlmInventoryControl.Forms
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(109, 36);
             this.label3.TabIndex = 80;
-            this.label3.Text = "Preço :";
+            this.label3.Text = "Price :";
             // 
             // txtPreco
             // 
@@ -196,6 +196,7 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.TextBox txtPreco;
     }
 }
+
 
 
 

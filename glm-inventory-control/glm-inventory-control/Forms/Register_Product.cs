@@ -55,7 +55,7 @@ namespace GlmInventoryControl.Forms
             dataProduct.ProductDescription = txtDesc.Text;
             dataProduct.ProductPrice = Convert.ToDecimal(valorProd, CultureInfo.CurrentCulture);
             dataProduct.InsertProduct();
-            MessageBox.Show("Product Cadastrado com sucesso");
+            MessageBox.Show("Product registered successfully");
             txtProductName.Clear();
             txtDesc.Clear();
             txtPreco.Clear();
@@ -95,6 +95,7 @@ namespace GlmInventoryControl.Forms
         }
     }
 }
+
 
 
 

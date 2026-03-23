@@ -246,7 +246,7 @@ namespace GlmInventoryControl.Forms
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(65, 24);
             this.label5.TabIndex = 79;
-            this.label5.Text = "Preço:";
+            this.label5.Text = "Price:";
             // 
             // label3
             // 
@@ -475,9 +475,9 @@ namespace GlmInventoryControl.Forms
             this.cbFormaPag.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cbFormaPag.FormattingEnabled = true;
             this.cbFormaPag.Items.AddRange(new object[] {
-            "À vista",
+            "Cash",
             "Cartão",
-            "Crediário"});
+            "Installment"});
             this.cbFormaPag.Location = new System.Drawing.Point(287, 87);
             this.cbFormaPag.Margin = new System.Windows.Forms.Padding(2);
             this.cbFormaPag.Name = "cbFormaPag";
@@ -646,5 +646,6 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.Button cmdCancelar;
     }
 }
+
 
 

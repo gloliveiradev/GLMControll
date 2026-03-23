@@ -37,10 +37,11 @@ namespace GlmInventoryControl.Forms
             dados.SupplierPhone = txtSupplierPhone.Text;
             dados.SupplierCnpj = txtSupplierCnpj.Text;
             dados.AlterSupplier();
-            MessageBox.Show("Dados alterados");
+            MessageBox.Show("Data updated");
         }
     }
 }
+
 
 
 

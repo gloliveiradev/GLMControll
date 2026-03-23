@@ -27,7 +27,7 @@ namespace GlmInventoryControl.Forms
             dataFunc.EmployeeRole = txtCargo.Text;
 
             dataFunc.InsertEmployee();
-            MessageBox.Show("Employee inserido com sucesso");
+            MessageBox.Show("Employee added successfully");
             txtCargo.Text = "";
             txtCpf.Text = "";
             dateTimePicker1.Text = "";
@@ -37,5 +37,6 @@ namespace GlmInventoryControl.Forms
         }
     }
 }
+
 
 

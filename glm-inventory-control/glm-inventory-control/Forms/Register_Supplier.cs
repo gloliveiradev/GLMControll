@@ -28,9 +28,10 @@ namespace GlmInventoryControl.Forms
             txtSupplierName.Text = "";
             txtSupplierPhone.Text = "";
 
-            MessageBox.Show("Supplier incluído com sucesso");
+            MessageBox.Show("Supplier added successfully");
         }
     }
 }
+
 
 

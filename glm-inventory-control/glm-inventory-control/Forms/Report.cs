@@ -66,7 +66,7 @@ namespace GlmInventoryControl.Forms
             linha = "Customer";
             ev.Graphics.DrawString(linha, fonte, Brushes.Black, margemEsqueda + 200, posicaoVertical);
 
-            linha = "Preço";
+            linha = "Price";
             ev.Graphics.DrawString(linha, fonte, Brushes.Black, margemEsqueda + 400, posicaoVertical);
 
             linha = "Order Date";
@@ -108,7 +108,7 @@ namespace GlmInventoryControl.Forms
                 }
 
             }
-            else MessageBox.Show("Não existe Pessoa cadastrada!");
+            else MessageBox.Show("No records found!");
 
             if (contador > linhaPorPagina)
             {
@@ -123,5 +123,6 @@ namespace GlmInventoryControl.Forms
         
     }
 }
+
 
 

@@ -168,7 +168,7 @@ namespace GlmInventoryControl.Forms
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(118, 29);
             this.label5.TabIndex = 120;
-            this.label5.Text = "Endereço";
+            this.label5.Text = "Address";
             // 
             // label6
             // 
@@ -278,5 +278,6 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.ComboBox cbName;
     }
 }
+
 
 

@@ -39,11 +39,12 @@ namespace GlmInventoryControl.Forms
         private void cmdExclu_Click(object sender, EventArgs e)
         {
             dataSupplier.Delete();
-            MessageBox.Show("Supplier excluido");
+            MessageBox.Show("Supplier deleted");
             carregarTargetTable();
         }
     }
 }
+
 
 
 

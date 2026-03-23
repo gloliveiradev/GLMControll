@@ -40,12 +40,13 @@ namespace GlmInventoryControl.Forms
         private void cmdDelete_Click(object sender, EventArgs e)
         {
             dados.Delete();
-            MessageBox.Show("Customer excluido com sucesso");
+            MessageBox.Show("Customer deleted successfully");
             CarregaTargetTable();
         }
     
     }
 }
+
 
 
 

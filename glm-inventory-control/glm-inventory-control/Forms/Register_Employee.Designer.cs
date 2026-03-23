@@ -155,7 +155,7 @@ namespace GlmInventoryControl.Forms
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(94, 24);
             this.label5.TabIndex = 107;
-            this.label5.Text = "Endereço";
+            this.label5.Text = "Address";
             // 
             // label6
             // 
@@ -222,4 +222,5 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.DateTimePicker dateTimePicker1;
     }
 }
+
 

@@ -165,7 +165,7 @@ namespace GlmInventoryControl.Forms
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(93, 36);
             this.label3.TabIndex = 61;
-            this.label3.Text = "Preço";
+            this.label3.Text = "Price";
             // 
             // label4
             // 
@@ -237,4 +237,5 @@ namespace GlmInventoryControl.Forms
         private System.Windows.Forms.OpenFileDialog openFileDialog1;
     }
 }
+
 
